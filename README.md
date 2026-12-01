@@ -1,5 +1,7 @@
 # Teste independente do Obscura 0.2.7: identidade declarada, robots.txt e opção furtiva
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729036.svg)](https://doi.org/10.5281/zenodo.24729036)
+
 Material suplementar do artigo **“Quem decide como o seu agente de IA se apresenta?”**, de Eduardo Moreth (em submissão).
 
 *English summary below.*
@@ -52,7 +54,9 @@ Textos e dados: [CC BY 4.0](LICENSE). Roteiros e páginas em `scripts/`: [MIT](L
 
 ## Como citar
 
-Ver [`CITATION.cff`](CITATION.cff).
+Moreth, E. (2026). *Teste independente do Obscura 0.2.7: protocolos, relatórios e dados (material suplementar)* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24729036
+
+Ver também [`CITATION.cff`](CITATION.cff).
 
 ---
 

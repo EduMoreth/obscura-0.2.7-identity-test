@@ -8,6 +8,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-01"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24729036"
 repository-code: "https://github.com/EduMoreth/obscura-0.2.7-identity-test"
 keywords:
   - AI agents
