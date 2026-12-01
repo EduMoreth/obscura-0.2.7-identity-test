@@ -1,0 +1,8 @@
+<!doctype html><html><head><title>Antes</title></head><body><h1 id="h">antes</h1><div id="a"></div><div id="t"></div><div id="s"></div>
+<script>
+document.title='Depois';document.getElementById('h').textContent='depois-do-js';
+fetch('/data.json').then(r=>r.json()).then(d=>{document.getElementById('a').textContent=d.valor});
+setTimeout(()=>{document.getElementById('t').textContent='timeout-ok'},500);
+class X extends HTMLElement{connectedCallback(){this.attachShadow({mode:'open'}).innerHTML='<b>shadow-ok</b>'}}
+customElements.define('x-el',X);document.getElementById('s').appendChild(document.createElement('x-el'));
+</script></body></html>

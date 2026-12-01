@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o como abaixo. / If you use this material, please cite it as below."
+title: "Teste independente do Obscura 0.2.7: protocolos, relatórios e dados (material suplementar)"
+type: dataset
+authors:
+  - family-names: Moreth
+    given-names: Eduardo
+version: "1.0.0"
+date-released: "2026-12-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/EduMoreth/obscura-0.2.7-identity-test"
+keywords:
+  - AI agents
+  - headless browser
+  - user-agent
+  - robots.txt
+  - AI governance
+  - data protection
+abstract: >-
+  Protocols, full reports and available scripts of an independent test of the
+  Obscura 0.2.7 headless browser (default Linux x86_64 package), run on
+  29 November 2026 in three environments operated by Claude, Grok and GPT
+  under the author's direction. Supplementary material for the article
+  "Who decides how your AI agent presents itself?".

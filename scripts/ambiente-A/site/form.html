@@ -1,0 +1,3 @@
+<!doctype html><html><body><form id="f"><input id="n" name="n"><button id="b" type="submit">ok</button></form><div id="r"></div>
+<iframe id="fr" srcdoc="<button id='ib' onclick=&quot;parent.document.getElementById('r2').textContent='iframe-click-ok'&quot;>x</button>"></iframe><div id="r2"></div>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('r').textContent='enviado:'+document.getElementById('n').value})</script></body></html>

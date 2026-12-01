@@ -1,0 +1,5 @@
+--stealth                    Enable stealth mode (consistent browser fingerprint, and with the `stealth` build feature, TLS impersonation plus tracker blocking). Global: applies to fetch, serve, scrape, and mcp
+--obey-robots                Respect robots.txt before navigating to an HTTP(S) URL. Global: applies to fetch and scrape
+--user-agent <USER_AGENT>    Override the User-Agent sent with every request. Global: applies to fetch, serve, scrape, and mcp. A subcommand-level --user-agent still wins where one exists
+--wait <WAIT> (subcomando fetch)   Maximum adaptive post-load settle time in seconds. When supplied explicitly, this is a fixed delay; the default is a 5-second cap that returns once the page is quiescent
+--allow-private-network      Permit fetches to loopback, RFC1918, and link-local addresses. Default is to block them (SSRF fix from #4). Use this for local development against http://localhost:N or http://192.168.x.y. Equivalent to `OBSCURA_ALLOW_PRIVATE_NETWORK=1` but per-process and survives in command pipelines
